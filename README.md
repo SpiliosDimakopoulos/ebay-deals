@@ -4,6 +4,8 @@
 
 ![status](https://img.shields.io/badge/status-archived%20experiment-lightgrey)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![tests](https://github.com/SpiliosDimakopoulos/ebay-deals/actions/workflows/tests.yml/badge.svg)
+![platform](https://img.shields.io/badge/platform-Windows-0078D6)
 ![deps](https://img.shields.io/badge/dependencies-standard%20library%20only-brightgreen)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -76,7 +78,7 @@ Lowering the bar would not have helped: no candidate had a margin between 10 % a
 
 ## Running it
 
-Standard library only, Python 3.10+.
+Standard library only, Python 3.10+. Built for Windows (it ran as Windows scheduled tasks); the core logic is portable, the process-control helpers are Windows-first.
 
 ```bash
 cp .env.example .env          # add an eBay production keyset (application token, Browse API)
