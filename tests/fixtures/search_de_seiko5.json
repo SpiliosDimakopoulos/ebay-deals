@@ -1,0 +1,247 @@
+{
+ "total": 7,
+ "limit": 200,
+ "offset": 0,
+ "itemSummaries": [
+  {
+   "itemId": "v1|9000000001|0",
+   "title": "Seiko 5 SNK809 Automatik Herren Uhr Edelstahl",
+   "price": {
+    "value": "49.90",
+    "currency": "EUR"
+   },
+   "itemLocation": {
+    "country": "DE"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img1.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000001",
+   "shippingOptions": [
+    {
+     "shippingCostType": "FIXED",
+     "shippingCost": {
+      "value": "4.99",
+      "currency": "EUR"
+     }
+    }
+   ]
+  },
+  {
+   "itemId": "v1|9000000002|0",
+   "title": "Seiko 5 Armband Ersatz Strap 20mm",
+   "price": {
+    "value": "8.00",
+    "currency": "EUR"
+   },
+   "itemLocation": {
+    "country": "DE"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img2.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000002",
+   "shippingOptions": [
+    {
+     "shippingCostType": "FIXED",
+     "shippingCost": {
+      "value": "3.00",
+      "currency": "EUR"
+     }
+    }
+   ]
+  },
+  {
+   "itemId": "v1|9000000003|0",
+   "title": "Seiko 5 Automatik Herrenuhr",
+   "price": {
+    "value": "60.00",
+    "currency": "EUR"
+   },
+   "itemLocation": {
+    "country": "DE"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img3.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000003",
+   "shippingOptions": [
+    {
+     "shippingCostType": "FIXED",
+     "shippingCost": {
+      "value": "25.00",
+      "currency": "EUR"
+     }
+    }
+   ]
+  },
+  {
+   "itemId": "v1|9000000004|0",
+   "title": "Seiko 5 SNKE01 Automatik Uhr",
+   "price": {
+    "value": "30.00",
+    "currency": "EUR"
+   },
+   "itemLocation": {
+    "country": "DE"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "AUCTION"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img4.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000004",
+   "shippingOptions": [
+    {
+     "shippingCostType": "FIXED",
+     "shippingCost": {
+      "value": "5.00",
+      "currency": "EUR"
+     }
+    }
+   ],
+   "currentBidPrice": {
+    "value": "30.00",
+    "currency": "EUR"
+   },
+   "bidCount": 3,
+   "itemEndDate": "2030-01-01T20:00:00.000Z"
+  },
+  {
+   "itemId": "v1|9000000005|0",
+   "title": "Seiko 5 Uhr aus England",
+   "price": {
+    "value": "40.00",
+    "currency": "GBP"
+   },
+   "itemLocation": {
+    "country": "DE"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img5.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000005",
+   "shippingOptions": [
+    {
+     "shippingCostType": "FIXED",
+     "shippingCost": {
+      "value": "4.00",
+      "currency": "EUR"
+     }
+    }
+   ]
+  },
+  {
+   "itemId": "v1|9000000006|0",
+   "title": "Seiko 5 Uhr Versand nach Vereinbarung",
+   "price": {
+    "value": "40.00",
+    "currency": "EUR"
+   },
+   "itemLocation": {
+    "country": "DE"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img6.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000006",
+   "shippingOptions": [
+    {
+     "shippingCostType": "CALCULATED"
+    }
+   ]
+  },
+  {
+   "itemId": "v1|9000000007|0",
+   "title": "Seiko 5 Uhr aus UK",
+   "price": {
+    "value": "40.00",
+    "currency": "EUR"
+   },
+   "itemLocation": {
+    "country": "GB"
+   },
+   "conditionId": "3000",
+   "condition": "Used",
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "image": {
+    "imageUrl": "https://i.example.invalid/img7.jpg"
+   },
+   "categories": [
+    {
+     "categoryId": "31387"
+    }
+   ],
+   "itemWebUrl": "https://www.ebay.de/itm/9000000007",
+   "shippingOptions": [
+    {
+     "shippingCostType": "FIXED",
+     "shippingCost": {
+      "value": "4.00",
+      "currency": "EUR"
+     }
+    }
+   ]
+  }
+ ]
+}

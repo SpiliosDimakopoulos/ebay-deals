@@ -1,0 +1,55 @@
+{
+ "itemId": "v1|9000000001|0",
+ "title": "Seiko 5 SNK809 Automatik Herren Uhr Edelstahl",
+ "price": {
+  "value": "49.90",
+  "currency": "EUR"
+ },
+ "itemLocation": {
+  "country": "DE"
+ },
+ "buyingOptions": [
+  "FIXED_PRICE"
+ ],
+ "shippingOptions": [
+  {
+   "shippingCostType": "FIXED",
+   "shippingCost": {
+    "value": "6.99",
+    "currency": "EUR"
+   },
+   "importCharges": {
+    "value": "0.00",
+    "currency": "EUR"
+   }
+  },
+  {
+   "shippingCostType": "FIXED",
+   "shippingCost": {
+    "value": "4.99",
+    "currency": "EUR"
+   },
+   "importCharges": {
+    "value": "0.00",
+    "currency": "EUR"
+   },
+   "minEstimatedDeliveryDate": "2030-01-05T00:00:00.000Z",
+   "maxEstimatedDeliveryDate": "2030-01-10T00:00:00.000Z"
+  }
+ ],
+ "estimatedAvailabilities": [
+  {
+   "estimatedAvailabilityStatus": "IN_STOCK",
+   "estimatedAvailableQuantity": 1
+  }
+ ],
+ "returnTerms": {
+  "returnsAccepted": false
+ },
+ "localizedAspects": [
+  {
+   "name": "Brand",
+   "value": "Seiko"
+  }
+ ]
+}

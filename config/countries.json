@@ -1,0 +1,14 @@
+{
+ "sweep": [
+  "DE",
+  "IT",
+  "FR",
+  "ES",
+  "AT",
+  "NL",
+  "BE",
+  "GR",
+  "CY"
+ ],
+ "_why": "PLAN 3.3: EU + GR + CY sellers via EBAY_DE + itemLocationCountry, one country per call; no UK/US (H5)"
+}

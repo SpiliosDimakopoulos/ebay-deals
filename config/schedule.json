@@ -1,0 +1,29 @@
+{
+ "slots": {
+  "8": [
+   "new",
+   "auction"
+  ],
+  "11": [
+   "new",
+   "auction"
+  ],
+  "14": [
+   "new",
+   "auction"
+  ],
+  "17": [
+   "new",
+   "auction"
+  ],
+  "20": [
+   "new",
+   "auction"
+  ],
+  "23": [
+   "new",
+   "auction"
+  ]
+ },
+ "_why": "6 sweeps, auctions in every one (E5, 23-11): the 4 h window of 3 slots never saw an auction ending 00-11 or 15-17; now 08:00-03:00 is covered. 14 queries x 9 countries x 2 modes = 252 calls a slot (cap 400), 1512 a day (cap 2000)"
+}

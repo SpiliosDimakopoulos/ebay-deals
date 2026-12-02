@@ -1,0 +1,167 @@
+{
+ "_why": "PLAN 3.5 (3): English words are APPENDED to the eBay title (never replace it) so the Vinted model patterns (Greek/English) and model codes both match; defective = 'for parts' so the exclude_title regex catches it",
+ "append": [
+  [
+   "\\buhr(en)?\\b",
+   "watch"
+  ],
+  [
+   "\\barmbanduhr\\b",
+   "watch"
+  ],
+  [
+   "\\borologio\\b|\\borologi\\b",
+   "watch"
+  ],
+  [
+   "\\bmontre(s)?\\b",
+   "watch"
+  ],
+  [
+   "\\breloj(es)?\\b",
+   "watch"
+  ],
+  [
+   "\\bhorloge\\b|\\bhorloges\\b",
+   "watch"
+  ],
+  [
+   "\\bautomatik\\b|\\bautomatico\\b|\\bautomatique\\b|\\bautomático\\b|\\bautomatisch\\b",
+   "automatic"
+  ],
+  [
+   "\\bherren(uhr)?\\b|\\buomo\\b|\\bhomme\\b|\\bhombre\\b|\\bheren\\b|\\bmännlich\\b",
+   "men"
+  ],
+  [
+   "\\bdamen(uhr)?\\b|\\bdonna\\b|\\bfemme\\b|\\bmujer\\b|\\bdames\\b",
+   "women"
+  ],
+  [
+   "\\bkinder\\b|\\bbambino\\b|\\benfant\\b|\\bniño\\b|\\bkinderen\\b",
+   "kids"
+  ],
+  [
+   "\\bspiel(e)?\\b|\\bgioco\\b|\\bgiochi\\b|\\bjeu\\b|\\bjeux\\b|\\bjuego(s)?\\b|\\bspel\\b",
+   "game"
+  ],
+  [
+   "\\bkonsole\\b|\\bconsola\\b|\\bconsole\\b",
+   "console"
+  ],
+  [
+   "\\bpoloshirt\\b|\\bpolo-shirt\\b|\\bpoloshirts\\b",
+   "polo"
+  ],
+  [
+   "\\bherrenuhr\\b",
+   "men watch"
+  ],
+  [
+   "\\bedelstahl\\b|\\bacciaio\\b|\\bacier\\b|\\bacero\\b",
+   "stainless steel"
+  ],
+  [
+   "\\bsammlung\\b|\\bkonvolut\\b|\\bposten\\b|\\blotto\\b|\\blote\\b|\\bpaket\\b|\\bbundle\\b",
+   "lot"
+  ],
+  [
+   "\\bset\\b|\\bkit\\b|\\bconjunto\\b",
+   "set"
+  ],
+  [
+   "\\bdefekt\\b|\\bkaputt\\b|\\bguasto\\b|\\bdifettoso\\b|\\bdéfectueux\\b|\\ben panne\\b|\\bhs\\b|\\bdefect\\b|\\bdefectuoso\\b|\\bavariado\\b|\\bkapot\\b|\\bbastler\\b|\\bfor parts\\b",
+   "for parts"
+  ],
+  [
+   "\\bersatzteil(e)?\\b|\\bricambi\\b|\\bpièces\\b|\\brepuestos\\b",
+   "parts"
+  ],
+  [
+   "\\bband\\b|\\barmband\\b|\\bcinturino\\b|\\bbracelet\\b|\\bcorrea\\b|\\bbandje\\b",
+   "strap"
+  ],
+  [
+   "\\bkarton\\b|\\bscatola\\b|\\bboîte\\b|\\bcaja\\b|\\bdoos\\b|\\borigin(al|ale)?verpackung\\b",
+   "box"
+  ],
+  [
+   "\\bneu\\b|\\bnuovo\\b|\\bneuf\\b|\\bnuevo\\b|\\bnieuw\\b",
+   "new"
+  ],
+  [
+   "\\bgebraucht\\b|\\busato\\b|\\boccasion\\b|\\busado\\b|\\bgebruikt\\b",
+   "used"
+  ],
+  [
+   "\\bhülle\\b|\\bcustodia\\b|\\bhousse\\b|\\bfunda\\b|\\bhoesje\\b",
+   "case"
+  ],
+  [
+   "\\bschwarz\\b|\\bnero\\b|\\bnoir\\b|\\bnegro\\b|\\bzwart\\b",
+   "black"
+  ],
+  [
+   "\\bblau\\b|\\bblu\\b|\\bbleu\\b|\\bazul\\b|\\bblauw\\b",
+   "blue"
+  ],
+  [
+   "\\bweiß\\b|\\bweiss\\b|\\bbianco\\b|\\bblanc\\b|\\bblanco\\b|\\bwit\\b",
+   "white"
+  ],
+  [
+   "\\brot\\b|\\brosso\\b|\\brouge\\b|\\brojo\\b|\\brood\\b",
+   "red"
+  ],
+  [
+   "\\bgrün\\b|\\bverde\\b|\\bvert\\b|\\bgroen\\b",
+   "green"
+  ],
+  [
+   "\\bkleid\\b|\\bkleidung\\b",
+   "clothing"
+  ],
+  [
+   "\\bgrösse\\b|\\bgröße\\b|\\btaglia\\b|\\btaille\\b|\\btalla\\b|\\bmaat\\b",
+   "size"
+  ],
+  [
+   "\\bsammlerstück\\b|\\bcollezione\\b|\\bcollection\\b|\\bcolección\\b",
+   "collection"
+  ],
+  [
+   "\\bfiguren\\b|\\bfigurine\\b|\\bfiguras\\b|\\bfiguurtjes\\b|\\bminifigur(en)?\\b|\\bpersonaggi\\b",
+   "minifigures"
+  ],
+  [
+   "\\bcronografo\\b|\\bchronographe\\b|\\bcronógrafo\\b|\\bchrono\\b|\\bcrono\\b",
+   "chronograph"
+  ],
+  [
+   "\\bsolare\\b|\\bsolaire\\b",
+   "solar"
+  ],
+  [
+   "\\bquarz\\b|\\bquarzo\\b|\\bcuarzo\\b|\\bquartzuhr\\b|\\bquarzuhr\\b",
+   "quartz"
+  ]
+ ],
+ "_why_low_if": "Review 19-11: a title matching one of these keeps its reference but is low-confidence (never elite). women: O3, a ladies' watch was valued at the men's median (Tissot PRX Damen at 189 EUR; AUDIT_20261027: ladies' watches sell slow and cheap). not_the_model: O7, a model word that is keyword stuffing (an AQ-230 titled 'g-shock' keyed to G-Shock). restore: a watch 'for restore' is a part.",
+ "low_if": [
+  {
+   "niche": "watches",
+   "why": "women",
+   "pattern": "\\b(damen(uhr)?|donna|femme|mujer|dames|ladies|lady|women|woman|frauen)\\b"
+  },
+  {
+   "niche": "watches",
+   "why": "not_the_model",
+   "pattern": "\\b(AQ|MRW|MTP|LTP|LA|MQ|HDC|LW|W)-?\\d{2,4}"
+  },
+  {
+   "niche": "watches",
+   "why": "restore",
+   "pattern": "\\b(for restor\\w*|zum restaurieren|da restaurare|à restaurer|a restaurer|para restaurar|bastler\\w*|restauro)\\b"
+  }
+ ]
+}

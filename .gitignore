@@ -1,0 +1,31 @@
+# Allow-list: only code, config, docs and tests are versioned.
+# Runtime state, logs, deploy artefacts, control switches and secrets stay local.
+/*
+!/.gitignore
+!/.gitattributes
+!/.env.example
+!/.github/
+!/README.md
+!/LICENSE
+!/CLAUDE.md
+!/cli.py
+!/project.py
+!/adapters/
+!/config/
+!/core/
+!/docs/
+!/tools/
+!/tests/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.sqlite
+*.sqlite-*
+*.db
+secrets/
+state/
